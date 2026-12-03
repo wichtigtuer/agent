@@ -6,7 +6,7 @@
   "dependencies": {
     "@clack/prompts": "1.9.0",
     "@earendil-works/pi-coding-agent": "1.6.1",
-    "pnpm": "12.21.0",
+    "pnpm": "12.25.1",
     "skills": "1.9.0"
   }
 }
