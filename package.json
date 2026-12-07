@@ -5,7 +5,7 @@
   "description": "Version manifest for globally installed npm tools in the agent Docker image. Updated by Dependabot.",
   "dependencies": {
     "@clack/prompts": "1.9.0",
-    "@earendil-works/pi-coding-agent": "1.6.1",
+    "@earendil-works/pi-coding-agent": "1.8.0",
     "pnpm": "12.25.1",
     "skills": "1.9.0"
   }
